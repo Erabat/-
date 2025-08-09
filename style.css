@@ -1,0 +1,606 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: black;
+}
+header {
+  background-image: url(./images/bg.png);
+  background-size: cover;
+  height: 800px;
+  width: 100%;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.nov {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+}
+li {
+  color: white;
+  font-family: "Inter", sans-serif;
+  list-style: none;
+  font-size: 20px;
+}
+li span {
+  color: #bdae82;
+}
+.lang {
+  font-weight: bold;
+}
+.hero {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 300px;
+  padding: 100px;
+}
+.hero h1 {
+  font-size: 45px;
+  font-family: "Merriweather", serif;
+}
+.hero p {
+  width: 450px;
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+}
+.hero button {
+  width: 150px;
+  height: 50px;
+  background-color: #bdae82;
+  border: none;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+}
+.skills-hr hr {
+  background-color: #bdae82;
+  width: 250px;
+  height: 3px;
+  margin: 0 20px;
+}
+.skills-hr {
+  display: flex;
+  align-items: center;
+  height: 80px;
+  justify-content: center;
+  margin: 50px;
+}
+.skills-hr h1 {
+  color: #bdae82;
+  font-family: "Merriweather", serif;
+}
+.cards {
+  display: flex;
+}
+.card {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 300px;
+  height: 250px;
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  align-items: center;
+  text-align: center;
+  margin: 0 50px;
+}
+.card img {
+  width: 60px;
+}
+.portfolio-hr hr {
+  background-color: #bdae82;
+  width: 250px;
+  height: 3px;
+  margin: 0 20px;
+}
+.portfolio-hr {
+  display: flex;
+  align-items: center;
+  height: 80px;
+  justify-content: center;
+  margin: 50px;
+}
+.portfolio-hr h1 {
+  color: #bdae82;
+  font-family: "Merriweather", serif;
+}
+.buttons button:hover{
+    background: #bdae82;
+    color: black;   
+}
+.buttons{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  padding-bottom: 40px;
+}
+.buttons button {
+    color: #bdae82;
+  width: 200px;
+  height: 40px;
+  background-color: black;
+  margin: 2px;
+  font-size: larger;
+  
+}
+.images {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.images img {
+  padding: 20px;
+}
+.video-hr {
+  display: flex;
+  align-items: center;
+  height: 80px;
+  justify-content: center;
+}
+.video-hr hr {
+  background-color: #bdae82;
+  width: 250px;
+  height: 3px;
+  margin: 0 20px;
+}
+.video-hr h1 {
+  color: #bdae82;
+  font-family: "Merriweather", serif;
+}
+.video img {
+  height: 100px;
+  margin-left: 650px;
+  margin-top: 300px;
+}
+.imagges {
+  background-image: url(./images/video-player.jpg);
+  width: 1400px;
+  height: 705px;
+  margin-left: 50px;
+}
+.price-hr hr {
+  background-color: #bdae82;
+  width: 250px;
+  height: 3px;
+  margin: 0 20px;
+}
+.price-hr {
+  display: flex;
+  align-items: center;
+  height: 80px;
+  justify-content: center;
+  margin: 50px;
+}
+.price-hr h1 {
+  color: #bdae82;
+  font-family: "Merriweather", serif;
+}
+.text {
+  color: white;
+  width: 350px;
+  height: 500px;
+  border: 5px solid #bdae82;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  font-size:larger;
+}
+.price-1 {
+  display: flex;
+  flex-direction: row;
+  margin: 20px;
+  margin-left: 100px;
+  gap: 60px;
+}
+.text {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 500px;
+  font-family: "Inter", sans-serif; 
+}
+.text h3 {
+  font-size: 45px;
+  font-family: "Merriweather", serif;
+}
+.text p {
+  width: 450px;
+  font-size: 20px;
+  color: #bdae82;
+  font-size: 40px;
+}
+.text button {
+  width: 150px;
+  height: 50px;
+  background-color: #bdae82;
+  border: none;
+  font-size: 20px;
+}
+.contact img{
+    margin: 150px 40px;
+}
+.contact h1{
+    color: #bdae82;
+    font-family: "Merriweather", serif;
+}
+form{
+    background-image: url(./images/contact-2.jpg);
+    width: 1380px;
+    height: 600px;
+    border: none;
+    padding: 30px;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+}
+.contact h1{
+    margin-left: 1010px;
+    margin-top: 50px;
+}
+input{
+    width: 250px;
+    height: 30px;
+    background: none;
+    margin-left: 1000px;
+    padding: 10px;
+    border:2px solid #bdae82;
+    font-family: "Inter", sans-serif; 
+}
+.email, .phone,.message{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-family: "Inter", sans-serif; 
+}
+.contact button{
+    width: 150px;
+    height: 50px;
+    background: #bdae82;
+    margin-left: 1010px;
+    font-size: large;
+    font-family: "Inter", sans-serif; 
+}
+
+footer {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 0 30px;
+}
+.icon img{
+    width: 20px;
+    /* margin-left: 200px; */
+}
+.footer span{
+    padding: 20px;
+}
+/* === ОБЩИЕ НАСТРОЙКИ === */
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+ @media screen and (max-width: 1024px) {
+        .hero {
+          padding: 50px;
+        }
+        
+        .hero p {
+          width: 100%;
+          max-width: 450px;
+        }
+        
+        .cards {
+          justify-content: center;
+        }
+        
+        .card {
+          margin: 0 25px 30px;
+        }
+        
+        .imagges {
+          height: 350px;
+          margin: 0 20px;
+        }
+        
+        .price-1 {
+          gap: 20px;
+        }
+        
+        .text {
+          width: 320px;
+        }
+      }
+      
+      /* Планшеты */
+      @media screen and (max-width: 768px) {
+        .header {
+          padding: 15px;
+        }
+        
+        .nov {
+          width: 60%;
+        }
+        
+        li {
+          font-size: 18px;
+        }
+        
+        .hero {
+          padding: 30px;
+          height: 250px;
+        }
+        
+        .hero h1 {
+          font-size: 35px;
+        }
+        
+        .hero p {
+          font-size: 18px;
+        }
+        
+        .skills-hr, .portfolio-hr, .price-hr, .video-hr {
+          margin: 30px 0;
+        }
+        
+        .skills-hr hr, .portfolio-hr hr, .price-hr hr, .video-hr hr {
+          width: 150px;
+        }
+        
+        .cards {
+          flex-direction: column;
+          align-items: center;
+        }
+        
+        .card {
+          margin: 0 0 30px;
+          width: 280px;
+        }
+        
+        .buttons {
+          padding: 20px;
+        }
+        
+        .buttons button {
+          width: 150px;
+          font-size: medium;
+        }
+        
+        .images img {
+          padding: 10px;
+        }
+        
+        .imagges {
+          height: 250px;
+        }
+        
+        .text {
+          width: 300px;
+          margin-bottom: 20px;
+        }
+        
+        .text h3 {
+          font-size: 35px;
+        }
+        
+        .text p {
+          font-size: 30px;
+        }
+        
+        form {
+          align-items: center;
+          text-align: center;
+          min-height: 500px;
+        }
+        
+        input {
+          width: 280px;
+        }
+      }
+      
+      /* Мобильные устройства */
+      @media screen and (max-width: 480px) {
+        .mobile-menu-toggle {
+          display: block;
+        }
+        
+        .nov {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: rgba(0,0,0,0.95);
+          flex-direction: column;
+          padding: 20px;
+          width: 100%;
+        }
+        
+        .nov.active {
+          display: flex;
+        }
+        
+        .nov li {
+          padding: 10px 0;
+          text-align: center;
+          width: 100%;
+        }
+        
+        header {
+          height: auto;
+          min-height: 100vh;
+        }
+        
+        .header {
+          position: relative;
+          flex-wrap: wrap;
+        }
+        
+        .hero {
+          padding: 20px;
+          height: auto;
+          min-height: 300px;
+        }
+        
+        .hero h1 {font-size: 28px;
+        }
+        
+        .hero p {
+          font-size: 16px;
+          width: 100%;
+        }
+        
+        .hero button {
+          width: 130px;
+          height: 45px;
+          font-size: 16px;
+        }
+        
+        .skills-hr hr, .portfolio-hr hr, .price-hr hr, .video-hr hr {
+          width: 80px;
+        }
+        
+        .skills-hr h1, .portfolio-hr h1, .price-hr h1, .video-hr h1 {
+          font-size: 1.8rem;
+        }
+        
+        .card {
+          width: 250px;
+          height: 220px;
+          font-size: 16px;
+          margin-bottom: 20px;
+        }
+        
+        .buttons {
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+        
+        .buttons button {
+          width: 200px;
+          height: 35px;
+          font-size: 16px;
+        }
+        
+        .images {
+          flex-direction: column;
+          padding: 0 10px;
+        }
+        
+        .imagges {
+          height: 200px;
+          margin: 0 10px;
+        }
+        
+        .price-1 {
+          flex-direction: column;
+          align-items: center;
+          margin: 10px;
+        }
+        
+        .text {
+          width: 280px;
+          min-height: 450px;
+          padding: 15px;
+        }
+        
+        .text h3 {
+          font-size: 28px;
+        }
+        
+        .text p {
+          font-size: 24px;
+        }
+        
+        .text span {
+          font-size: 16px;
+        }
+        
+        form {
+          padding: 20px;
+          min-height: 400px;
+        }
+        
+        .contact h1 {
+          font-size: 1.8rem;
+        }
+        
+        input {
+          width: 100%;
+          max-width: 250px;
+        }
+        
+        footer {
+          flex-direction: column;
+          gap: 15px;
+          text-align: center;
+          padding: 20px;
+        }
+      }
+      
+      /* Очень маленькие экраны */
+      @media screen and (max-width: 320px) {
+        .hero h1 {
+          font-size: 24px;
+        }
+        
+        .hero p {
+          font-size: 14px;
+        }
+        
+        .card {
+          width: 200px;
+        }
+        
+        .text {
+          width: 250px;
+        }
+        
+        .buttons button {
+          width: 180px;
+        }
+        
+        input {
+          width: 200px;
+        }
+      }
+      
+      /* Общие настройки */
+      html {
+        box-sizing: border-box;
+        font-size: 16px;
+      }
+      
+      *, *::before, *::after {
+        box-sizing: inherit;
+      }
+      
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
